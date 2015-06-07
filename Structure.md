@@ -11,45 +11,36 @@
 ## MultiBit
 二次元配列クラス。ビット演算テンプレートクラス。  
 テンプレート引数に大きさを指定することでサイズを指定して使用する。  
-ビット演算を用いるため、大きさは8の倍数にしかとれない。  
-また、プロキシクラスによってoperator[]を実現しているため、operator[]をオーバーライドすることは推奨しない。
+プロキシクラスによってoperator[]を実現しているため、operator[]をオーバーライドすることは推奨しない。
 std::initialize_listで初期化できるが、内部ではbool型になる。
   
 [基底クラス]  
-[演算子]：=,[],std::ostream<<,std::istream>>  
+[演算子]：=,&,|,^,<<,>>,&=,\=,^=,<<=,>>=,[size_t][size_t],std::ostream<<,std::istream>>  
 
-## Block
-8,8でブロックを扱うクラス。
-GetRotateにより回転後のブロック、GetReverseにより反転後のブロックを抽出できる。
+## Matrix
+盤面、ブロックを取り扱うクラス  
+移動回転反転に加えて配置可能かテストすることも可能  
+Get~関数によって参照ではなくコピーを取得できる。  
+FieldとBlockはtypedefが存在する。  
   
-[派生クラス]：MultiBit\<BLOCK_HEIGHT,BLOCK_WIDTH\>  
-[演算子]：=,[],std::ostream<<,std::istream>>  
+[typedef] Matrix<Block_WIDTH,BLCOK_HEIGHT> Block,Matrix<FIELD_WIDTH,FIELD_HEIGHT> Field   
+[演算子]：=,&,|,^,<<,>>,&=,\=,^=,<<=,>>=,[size_t][size_t],std::ostream<<,std::istream>>  
 
-
-## Field
-32,32で盤面を扱うクラス。
-Projectionにより石操作を確定し、
-isLayPossibleによって石操作が可能であるか判別する。
-GetListLayPossibleによって石が置けることのできるリストを取得する。
-  
-[派生クラス]：MultiBit\<FIELD_HEIGHT,FIELD_WIDTH\>  
-[演算子]：=,[],std::ostream<<,std::istream>>  
-
-## Hand
+## Transform
 石操作を保持するクラス。
-石、位置、回転、点反転を保持する
-
+位置、回転、反転を保持する
+  
 [演算子]：=,std::ostream<<
 
 ## Problem
 問題を管理するクラス、テキストファイルをBlockとFieldに変換する。  
 GetBlockで石の取得、GetFieldで盤面の取得、
 Countで石の数を取得する。
-
+  
 [演算子]：=
 
 ## Answer
 回答を管理するクラス。
 SetFieldで初期盤面を登録した後、AddBlockで石操作を追加し、Exportで出力する。
-
+  
 [演算子]：=
