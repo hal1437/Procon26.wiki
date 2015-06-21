@@ -44,7 +44,7 @@ class Matrix;
 | operator>>=  operator<<=                     | size_t        | [Matrix](current)  | ビットシフトを行い代入する。                           |
 
 ### Non-member functions
-| 演算子名   | 引数                 | 戻り値       | 説明                     |
+| 関数名   | 引数                 | 戻り値       | 説明                     |
 |------------|----------------------|--------------|--------------------------|
 | operator<< | std::ostream,  [Matrix](Matrix) | std::ostream | ストリームへ出力する。   |
 | operator>> | std::istream,  [Matrix](Matrix) | std::istream | ストリームから入力する。 |
