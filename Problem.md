@@ -6,7 +6,7 @@
 class Problem;
 ```
 
-　問題を保持するクラス。一つの[Field](Matrix)と可変長個の[Block](Matrix)と[Transform](Transform)を内包している。protected継承なのでLayerにキャストは推奨しない。
+　問題を保持するクラス。Inport以外はだいたいリードオンリーになる。コンストラクタにファイル名書くとすぐ使える。ディレクトリには気をつけて。
 
 ### Member functions
 | 関数名           	| 引数        	| 戻り値      	| 説明                              	|
