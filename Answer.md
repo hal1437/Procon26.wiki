@@ -21,3 +21,7 @@ class Answer;
 | GetProjectedField | void              | [Field](Matrix)      | 初期盤面にブロックを全て投影した盤面を取得する。 |
 | Export            | std::string       |  bool      |    回答を引数のパスに出力する。                       |
  
+### Member functions
+| 関数名          | 引数           | 戻り値    | 説明                 |
+|----------------|---------------|----------|----------------------|
+| operator<<     | size_t,size_t | bool     | ostreamにExportする。 |
