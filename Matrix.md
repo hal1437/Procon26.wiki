@@ -10,7 +10,7 @@ class Matrix;
 　テンプレート引数に与えた大きさで二次元配列を保持するクラス。[MultiBit](MultiBit)を継承し、一つの要素につき1bitになるように最適化した。メンバ関数によって競技ルールにおける石操作を適用できる。  
 　要するにbool型の二次元配列をテンプレート引数で大きさ変更できるようにしてビット単位で最適化して、競技ルールに従って関数追加しただけのもの。
 
-## Member functions
+### Member functions
 | 関数名             | 引数             | 戻り値                 | 説明                                                   |
 |--------------------|------------------|------------------------|--------------------------------------------------------|
 | Projection         | [Matrix](Matrix)           | [Matrix](current)&               | 自身に引数のMatrixを重ね合わせる                       |                                                                        
@@ -30,7 +30,7 @@ class Matrix;
 | Normalize          | void             | [Matrix](current)&               | 変形を無効化し一意の[Matrix](Matrix)に変形する                   |                                                                        
 | toBitset           | void             | std::bitset            | なんだかんだしてbitsetに変換する                       |                                                                        
 
-## Operator
+### Operator
 | 演算子名                                    | 引数          | 戻り値   | 説明                                                   |
 |---------------------------------------------|---------------|----------|--------------------------------------------------------|
 | operator[]                                  | size_t,size_t | bool     | プロキシクラスによって二次元配列の位置にアクセスする。 |
@@ -43,7 +43,7 @@ class Matrix;
 | operator>>  operator<<                       | size_t        | current  | ビットシフトを行う。                                   |
 | operator>>=  operator<<=                     | size_t        | current  | ビットシフトを行い代入する。                           |
 
-## Non-member functions
+### Non-member functions
 | 演算子名   | 引数                 | 戻り値       | 説明                     |
 |------------|----------------------|--------------|--------------------------|
 | operator<< | std::ostream,  matrix | std::ostream | ストリームへ出力する。   |
