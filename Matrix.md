@@ -34,17 +34,17 @@ class Matrix;
 | 演算子名                                    | 引数          | 戻り値   | 説明                                                   |
 |---------------------------------------------|---------------|----------|--------------------------------------------------------|
 | operator[]                                  | size_t,size_t | bool     | プロキシクラスによって二次元配列の位置にアクセスする。 |
-| operator==                                  | current       | bool     | 自身と引数のMatrixが等しいかどうか比較する。           |
-| operator!=                                  | current       | bool     | 自身と引数のMatrixが等しくないかどうか比較する。       |
-| operator<                                   | current       | bool     | 自身と引数の大小を比較する。                           |
-| operator~                                   | current       | current& | ビットを反転する。                                     |
-| operator&  operator\|  operator^               | current       | current  | AND演算を行う。                                        |
-| operator~=  operator&=  operator|=  operator^= | current       | current& | ビット演算し代入する。                                 |
-| operator>>  operator<<                       | size_t        | current  | ビットシフトを行う。                                   |
-| operator>>=  operator<<=                     | size_t        | current  | ビットシフトを行い代入する。                           |
+| operator==                                  | [Matrix](current)       | bool     | 自身と引数のMatrixが等しいかどうか比較する。           |
+| operator!=                                  | [Matrix](current)       | bool     | 自身と引数のMatrixが等しくないかどうか比較する。       |
+| operator<                                   | [Matrix](current)       | bool     | 自身と引数の大小を比較する。                           |
+| operator~                                   | [Matrix](current)       | [Matrix](current)& | ビットを反転する。                                     |
+| operator&  operator\|  operator^               | [Matrix](current)       | [Matrix](current)  | AND演算を行う。                                        |
+| operator~=  operator&=  operator|=  operator^= | current       | [Matrix](current)& | ビット演算し代入する。                                 |
+| operator>>  operator<<                       | size_t        | [Matrix](current)  | ビットシフトを行う。                                   |
+| operator>>=  operator<<=                     | size_t        | [Matrix](current)  | ビットシフトを行い代入する。                           |
 
 ### Non-member functions
 | 演算子名   | 引数                 | 戻り値       | 説明                     |
 |------------|----------------------|--------------|--------------------------|
-| operator<< | std::ostream,  matrix | std::ostream | ストリームへ出力する。   |
-| operator>> | std::istream,  matrix | std::istream | ストリームから入力する。 |
+| operator<< | std::ostream,  [Matrix](Matrix) | std::ostream | ストリームへ出力する。   |
+| operator>> | std::istream,  [Matrix](Matrix) | std::istream | ストリームから入力する。 |
