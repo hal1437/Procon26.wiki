@@ -11,21 +11,22 @@ class Matrix;
 　要するにbool型の二次元配列をテンプレート引数で大きさ変更できるようにしてビット単位で最適化して、競技ルールに従って関数追加しただけのもの。
 
 ## Method
-| 関数名             | 引数             | 戻り値                 | 説明                                                   | 備考                                                                   |
-|--------------------|------------------|------------------------|--------------------------------------------------------|------------------------------------------------------------------------|
-| Projection         | [Matrix](Matrix)           | [Matrix](current)&               | 自身に引数のMatrixを重ね合わせる                       |                                                                        |
-| Projection         | [Matrix](Matrix),  [Trasform](Transform) | [Matrix](current)&               | 自身に引数のMatrixを変形させ重ね合わせる               |                                                                        |
-| ReverseProjection  | [Matrix](Matrix)           | [Matrix](current)&               | Matrixが1の部分のみ自身の値を反転させる。              | ProjectionがOR演算に対してこちらはXOR演算。                            |
-| ReverseProjection  | [Matrix](Matrix)           | [Matrix](current)&               | 変形させたMatrixが1の部分のみ自身の値を反転させる。    |                                                                        |
-| Cross              | [Matrix](Matrix)           | bool                   | 引数のMatrixと衝突する位置があればtrueを返す           |                                                                        |
-| Cross              | [Matrix](Matrix),  [Point](Point)     | bool                   | 引数のMatrixを並行移動し衝突する位置があればtrueを返す |                                                                        |
-| Cross              | [Matrix](Matrix),  [Trasform](Transform) | bool                   | 引数のMatrixを変形し衝突する位置があればtrueを返す     |                                                                        |
-| ProjectionTest     | [Matrix](Matrix),  [Trasform](Transform) | bool                   | Projectionできるかテストし可能であればtrueを返す。     |                                                                        |
-| GetListLayPossible | [Matrix](Matrix)           | std::vector  <[Trasform](Transform)> | Projectionが可能になる変形を全て求める。               |                                                                        |
-|Transform           | [Trasform](Transform)        | [Matrix](current)&               | 自身をTransformに従って変形する。                      |                                                                        |
-| Move               | [Point](Point)            | [Matrix](current)&               | 自身を並行移動する。                                   |                                                                        |
-| Rotate               | [ANGLE](Constants) | [Matrix](current)&               | 自身を回転移動する。                                   |                                                                        |
-| Reverse            | bool = ture      | [Matrix](current)&               | 自身を反転移動する。                                   |                                                                        |
-| Get~~~             | *                | *                      | 自身を変更せずに変更させたコピーを生成して返す         | Projection,  ReverseProjection,  Transform,  Move,  Rotate,  Reverse  が対象 |
-| Normalize          | void             | [Matrix](current)&               | 変形を無効化し一意の[Matrix](Matrix)に変形する                   |                                                                        |
-| toBitset           | void             | std::bitset            | なんだかんだしてbitsetに変換する                       |                                                                        |
+| 関数名             | 引数             | 戻り値                 | 説明                                                   |
+|--------------------|------------------|------------------------|--------------------------------------------------------|
+| Projection         | [Matrix](Matrix)           | [Matrix](current)&               | 自身に引数のMatrixを重ね合わせる                       |                                                                        
+| Projection         | [Matrix](Matrix),  [Trasform](Transform) | [Matrix](current)&               | 自身に引数のMatrixを変形させ重ね合わせる               |                                                                        
+| ReverseProjection  | [Matrix](Matrix)           | [Matrix](current)&               | Matrixが1の部分のみ自身の値を反転させる。              | 
+| ReverseProjection  | [Matrix](Matrix)           | [Matrix](current)&               | 変形させたMatrixが1の部分のみ自身の値を反転させる。    |                                                                        
+| Cross              | [Matrix](Matrix)           | bool                   | 引数のMatrixと衝突する位置があればtrueを返す           |                                                                        
+| Cross              | [Matrix](Matrix),  [Point](Point)     | bool                   | 引数のMatrixを並行移動し衝突する位置があればtrueを返す |                                                                        
+| Cross              | [Matrix](Matrix),  [Trasform](Transform) | bool                   | 引数のMatrixを変形し衝突する位置があればtrueを返す     |                                                                        
+| ProjectionTest     | [Matrix](Matrix),  [Trasform](Transform) | bool                   | Projectionできるかテストし可能であればtrueを返す。     |                                                                        
+| GetListLayPossible | [Matrix](Matrix)           | std::vector  <[Trasform](Transform)> | Projectionが可能になる変形を全て求める。               |                                                                        
+|Transform           | [Trasform](Transform)        | [Matrix](current)&               | 自身をTransformに従って変形する。                      |                                                                        
+| Move               | [Point](Point)            | [Matrix](current)&               | 自身を並行移動する。                                   |                                                                        
+| Rotate               | [ANGLE](Constants) | [Matrix](current)&               | 自身を回転移動する。                                   |                                                                        
+| Reverse            | bool = ture      | [Matrix](current)&               | 自身を反転移動する。                                   |                                                                        
+| Get~~~             | *                | *                      | 自身を変更せずに変更させたコピーを生成して返す         | 
+| Normalize          | void             | [Matrix](current)&               | 変形を無効化し一意の[Matrix](Matrix)に変形する                   |                                                                        
+| toBitset           | void             | std::bitset            | なんだかんだしてbitsetに変換する                       |                                                                        
+
