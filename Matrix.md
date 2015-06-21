@@ -51,3 +51,19 @@ class Matrix;
 |------------|----------------------|--------------|--------------------------|
 | operator<< | std::ostream,  [Matrix](Matrix) | std::ostream | ストリームへ出力する。   |
 | operator>> | std::istream,  [Matrix](Matrix) | std::istream | ストリームから入力する。 |
+
+### Constants
+| 識別子        | 定数 |
+|--------------|-----|
+| FIELD_HEIGHT | 32  |
+| FIELD_WIDTH  | 32  |
+| BLOCK_HEIGHT | 8   |
+| BLOCK_HEIGHT | 8   |
+
+### Aliases
+| 型名                              | 別名  |
+|----------------------------------|-------|
+| Matrix<BLOCK_WIDTH,BLOCK_HEIGHT> | Block |
+| Matrix<FIELD_WIDTH,FIELD_HEIGHT> | Field |
+
+
