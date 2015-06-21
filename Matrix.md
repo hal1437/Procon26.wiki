@@ -11,8 +11,11 @@ class Matrix;
 　要するにbool型の二次元配列をテンプレート引数で大きさ変更できるようにしてビット単位で最適化して、競技ルールに従って関数追加しただけのもの。
 
 ### Member functions
-| 関数名             | 引数             | 戻り値                 | 説明                                                   |
-|--------------------|------------------|------------------------|--------------------------------------------------------|
+| 関数名             | 引数             | 戻り値                 | 説明                               |
+|-----------------|------------------|------------------------|--------------------------------------------------------|
+| (Constructor) | void             |       | デフォルトコンストラクタ          |                                                                        
+| (Constructor) | [Base](MultiBit) |       | MultiBitの内容をコピーする          |                                                                        
+| (Constructor) | std::initializer_list<  std::initializer_list\<T\>> |       | Tをboolに変換しコピーする          |                                                                        
 | Projection         | [Matrix](Matrix)           | [Matrix](current)&               | 自身に引数のMatrixを重ね合わせる                       |                                                                        
 | Projection         | [Matrix](Matrix),  [Trasform](Transform) | [Matrix](current)&               | 自身に引数のMatrixを変形させ重ね合わせる               |                                                                        
 | ReverseProjection  | [Matrix](Matrix)           | [Matrix](current)&               | Matrixが1の部分のみ自身の値を反転させる。              | 
