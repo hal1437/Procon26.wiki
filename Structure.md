@@ -4,7 +4,7 @@
 
 ・[Answer](Answer)  　　：回答  
 ・[Heuristic](Heuristic)  　：評価値  
-・[Layer](Layer)　　　：複数ブロック管理
+・[Layer](Layer)　　　：複数ブロック管理  
 ・[Matrix](Matrix)  　 　：盤面  
 ・[Multi](Multi) 　　　：多次元配列  
 ・[MultiBit](MultiBit)  　　：bool型二次元配列  
