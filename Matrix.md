@@ -30,3 +30,15 @@ class Matrix;
 | Normalize          | void             | [Matrix](current)&               | 変形を無効化し一意の[Matrix](Matrix)に変形する                   |                                                                        
 | toBitset           | void             | std::bitset            | なんだかんだしてbitsetに変換する                       |                                                                        
 
+#operator
+| 演算子名                                    | 引数          | 戻り値   | 説明                                                   |
+|---------------------------------------------|---------------|----------|--------------------------------------------------------|
+| operator[]                                  | size_t,size_t | bool     | プロキシクラスによって二次元配列の位置にアクセスする。 |
+| operator==                                  | current       | bool     | 自身と引数のMatrixが等しいかどうか比較する。           |
+| operator!=                                  | current       | bool     | 自身と引数のMatrixが等しくないかどうか比較する。       |
+| operator<                                   | current       | bool     | 自身と引数の大小を比較する。                           |
+| operator~                                   | current       | current& | ビットを反転する。                                     |
+| operator&  operator\|  operator^               | current       | current  | AND演算を行う。                                        |
+| operator~=  operator&=  operator|=  operator^= | current       | current& | ビット演算し代入する。                                 |
+| operator>>  operator<<                       | size_t        | current  | ビットシフトを行う。                                   |
+| operator>>=  operator<<=                     | size_t        | current  | ビットシフトを行い代入する。                           |
