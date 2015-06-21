@@ -1,0 +1,23 @@
+Structure  
+┣Answer  
+┣Heuristic  
+┣Layer  
+┣Matrix  
+┣Multi  
+┣MultiBit  
+┣Point  
+┣Problem  
+┣Solver  
+┗Transform  
+  
+Hal  
+┣Heuristics/  
+┃┣Cavity  
+┃┣Density  
+┃┣DensityAround  
+┃┣Score  
+┃┗WeightComposit  
+┗Solver/  
+　┣AStar  
+　┣BestFirst  
+　┗DLS
