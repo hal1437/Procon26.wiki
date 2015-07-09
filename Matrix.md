@@ -63,7 +63,7 @@ class Matrix;
 ### Aliases
 | 型名                              | 別名  |
 |----------------------------------|-------|
-| Matrix<BLOCK_WIDTH,BLOCK_HEIGHT> | Block |
-| Matrix<FIELD_WIDTH,FIELD_HEIGHT> | Field |
+| Matrix\<BLOCK_WIDTH,BLOCK_HEIGHT\> | Block |
+| Matrix\<FIELD_WIDTH,FIELD_HEIGHT\> | Field |
 
 
