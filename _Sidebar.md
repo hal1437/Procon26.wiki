@@ -1,11 +1,11 @@
 [Structure](Structure)  
 ┣[Answer](Answer)  
-┣Heuristic  
+┣[Heuristic](Heuristic)  
 ┣[Layer](Layer)  
 ┣[Matrix](Matrix)  
 ┣Multi  
 ┣MultiBit  
-┣Point  
+┣[Point](Point)  
 ┣[Problem](Problem)  
 ┣Solver  
 ┗Transform  
