@@ -22,8 +22,8 @@ class Matrix;
 | ReverseProjection  | [Matrix](Matrix)           | [Matrix](current)&               | 変形させたMatrixが1の部分のみ自身の値を反転させる。    |                                                                        
 | Cross              | [Matrix](Matrix)           | bool                   | 引数のMatrixと衝突する位置があればtrueを返す           |                                                                        
 | Cross              | [Matrix](Matrix),  [Point](Point)     | bool                   | 引数のMatrixを並行移動し衝突する位置があればtrueを返す |                                                                        
-| Cross              | [Matrix](Matrix),  [Trasform](Transform) | bool                   | 引数のMatrixを変形し衝突する位置があればtrueを返す     |                                                                        
-| ProjectionTest     | [Matrix](Matrix),  [Trasform](Transform) | bool                   | Projectionできるかテストし可能であればtrueを返す。     |                                                                        
+| Cross              | [Matrix](Matrix),  [Transform](Transform) | bool                   | 引数のMatrixを変形し衝突する位置があればtrueを返す     |                                                                        
+| ProjectionTest     | [Matrix](Matrix),  [Transform](Transform) | bool                   | Projectionできるかテストし可能であればtrueを返す。     |                                                                        
 | GetListLayPossible | [Matrix](Matrix)           | std::vector  <[Trasform](Transform)> | Projectionが可能になる変形を全て求める。               |                                                                        
 |Transform           | [Trasform](Transform)        | [Matrix](current)&               | 自身をTransformに従って変形する。                      |                                                                        
 | Move               | [Point](Point)            | [Matrix](current)&               | 自身を並行移動する。                                   |                                                                        
