@@ -2,13 +2,9 @@
 ┣[Answer](Answer)  
 ┣[Heuristic](Heuristic)  
 ┣[Layer](Layer)  
-┣[Matrix](Matrix)  
-┣Multi  
-┣MultiBit  
+┣[Matrix](Matrix)
 ┣[Point](Point)  
-┣[Problem](Problem)  
-┣Solver  
-┗Transform  
+┗[Problem](Problem)  
   
 Hal  
 ┣Heuristics/  
