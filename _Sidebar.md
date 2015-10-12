@@ -2,18 +2,6 @@
 ┣[Answer](Answer)  
 ┣[Heuristic](Heuristic)  
 ┣[Layer](Layer)  
-┣[Matrix](Matrix)
+┣[Matrix](Matrix)  
 ┣[Point](Point)  
 ┗[Problem](Problem)  
-  
-Hal  
-┣Heuristics/  
-┃┣Cavity  
-┃┣Density  
-┃┣DensityAround  
-┃┣Score  
-┃┗WeightComposit  
-┗Solver/  
-　┣AStar  
-　┣BestFirst  
-　┗DLS
